@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #eaf6ff;
+}
+
+
+.page {
+  padding: 30px;
+}
+
+
+.title {
+  text-align: center;
+  color: #0277bd;
+  margin-bottom: 30px;
+}
+
+
+.layout {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+
+.forms {
+  width: 360px;
+}
+
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+  color: #0288d1;
+}
+
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #b3e5fc;
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #03a9f4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0288d1;
+}
+
+
+.table-container {
+  min-width: 420px;
+}
+
+.task-table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.task-table th {
+  background: #03a9f4;
+  color: white;
+  padding: 12px;
+}
+
+.task-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #0288d1;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
