@@ -71,3 +71,5 @@ export default defineConfig([
   },
 ])
 ```
+Frontend deployed for task item application
+
